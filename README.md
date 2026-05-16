@@ -18,3 +18,4 @@ View your app in AI Studio: https://ai.studio/apps/807089d3-264e-4772-b994-4f991
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+"# Kashta_kala" 
